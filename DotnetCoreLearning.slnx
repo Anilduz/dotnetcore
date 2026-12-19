@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/01-HelloSwagger/">
+    <Project Path="src/01-HelloSwagger/HelloSwagger.csproj" />
+  </Folder>
+  <Folder Name="/src/02-BookStoreCrud/">
+    <Project Path="src/02-BookStoreCrud/BookStoreCrud.csproj" />
+  </Folder>
+  <Folder Name="/src/03-BookStoreCqrs/">
+    <Project Path="src/03-BookStoreCqrs/BookStoreCqrs.csproj" />
+  </Folder>
+  <Folder Name="/src/04-LinqPractices/">
+    <Project Path="src/04-LinqPractices/LinqPractices.csproj" />
+  </Folder>
+  <Folder Name="/src/05-ECommerceWebApi/">
+    <Project Path="src/05-ECommerceWebApi/ECommerceWebApi.csproj" />
+  </Folder>
+</Solution>
