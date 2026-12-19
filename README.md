@@ -5,6 +5,8 @@
 
 Five small projects I built while learning ASP.NET Core Web API, in the order I built them. Each step adds one idea on top of the previous one. All of them now target .NET 10 and build in one solution.
 
+🇹🇷 [Türkçe açıklama](#türkçe)
+
 | Step | Project | What it covers |
 |---|---|---|
 | 01 | [HelloSwagger](src/01-HelloSwagger) | First Web API, controllers, Swagger UI |
@@ -34,3 +36,27 @@ All data lives in memory and is reseeded on start. Names in the seed data are fi
 
 - [ECommerceApi](https://github.com/Anilduz/ECommerceApi): the same domain with tests and a cleaner structure
 - [OutboxKit](https://github.com/Anilduz/OutboxKit), [EdgeGate](https://github.com/Anilduz/EdgeGate): production-style patterns
+
+## Türkçe
+
+Bu repo, ASP.NET Core Web API öğrenirken yaptığım beş küçük projeyi yaptığım sırayla bir araya getiriyor. Her adım bir öncekinin üzerine tek bir yeni fikir ekliyor. Hepsi artık .NET 10'u hedefliyor ve tek bir solution içinde derleniyor.
+
+1. **HelloSwagger**: İlk Web API, controller'lar ve Swagger UI.
+2. **BookStoreCrud**: Bellek içi liste üzerinde CRUD endpoint'leri, `Startup` tarzı hosting.
+3. **BookStoreCqrs**: EF Core InMemory, seed verisi, command/query sınıfları, entity yerine view model kullanımı.
+4. **LinqPractices**: EF Core üzerinde `Where`, `First`/`Single`, `OrderBy`, projection ve `Any` alıştırmaları yapan konsol uygulaması.
+5. **ECommerceWebApi**: İlişkili ürün ve kategoriler, `Include`, oluşturma/okuma endpoint'leri, 404/400 yönetimi.
+
+### Çalıştırma
+
+```bash
+dotnet build
+dotnet run --project src/05-ECommerceWebApi
+# /swagger adresini açın
+```
+
+Tüm veriler bellekte tutulur ve her açılışta yeniden yüklenir. Seed verisindeki isimler hayalidir.
+
+### Sonrası
+
+Aynı alanın testli ve daha temiz bir versiyonu için [ECommerceApi](https://github.com/Anilduz/ECommerceApi), production tarzı desenler için [OutboxKit](https://github.com/Anilduz/OutboxKit) ve [EdgeGate](https://github.com/Anilduz/EdgeGate) repolarına bakabilirsiniz.
